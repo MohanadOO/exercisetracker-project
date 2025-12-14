@@ -10,11 +10,11 @@
   "dependencies": {
     "cors": "^2.8.5",
     "dotenv": "^8.2.0",
-    "ejs": "^3.1.6",
-    "express": "^4.16.4",
-    "mongodb": "^4.4.1",
-    "mongoose": "^6.2.7",
-    "nodemon": "^2.0.15"
+    "ejs": "^3.1.10",
+    "express": "^4.22.0",
+    "mongodb": "^4.17.2",
+    "mongoose": "^6.13.8",
+    "nodemon": "^3.1.11"
   },
   "repository": {
     "url": "https://github.com/freeCodeCamp/boilerplate-project-exercisetracker"
